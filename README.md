@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Archived and consolidated into [robinbril/claude-code-harness](https://github.com/robinbril/claude-code-harness) (v2.0.0).** Active development continues there under `skills/supergoal/`.
+
 # Supergoal
 
 Plan een grote softwaretaak samen met de agent, laat hem daarna autonoom bouwen, en laat niks "klaar" zijn tot een onafhankelijke controleur het bewijst.
